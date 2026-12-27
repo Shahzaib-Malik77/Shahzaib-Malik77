@@ -55,27 +55,27 @@ Flutter English-learning app with AI conversation practice.
 
 **AI and Voice**
 
-![Python](https://img.shields.io/badge/Python-0A101F?style=for-the-badge&logo=python&logoColor=3776AB)
-![LangChain](https://img.shields.io/badge/LangChain-0A101F?style=for-the-badge&logo=langchain&logoColor=FFFFFF)
-![LangGraph](https://img.shields.io/badge/LangGraph-0A101F?style=for-the-badge&logo=langgraph&logoColor=FFFFFF)
-![Vapi](https://img.shields.io/badge/Vapi-0A101F?style=for-the-badge&logoColor=22D3EE)
-![Telnyx](https://img.shields.io/badge/Telnyx-0A101F?style=for-the-badge&logoColor=00E5A0)
-![OpenAI](https://img.shields.io/badge/OpenAI-0A101F?style=for-the-badge&logo=openai&logoColor=FFFFFF)
+<a><img src="https://img.shields.io/badge/Python-0A101F?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" /></a>
+<a><img src="https://img.shields.io/badge/LangChain-0A101F?style=for-the-badge&logo=langchain&logoColor=FFFFFF" alt="LangChain" /></a>
+<a><img src="https://img.shields.io/badge/LangGraph-0A101F?style=for-the-badge&logo=langgraph&logoColor=FFFFFF" alt="LangGraph" /></a>
+<a><img src="https://img.shields.io/badge/Vapi-0A101F?style=for-the-badge&logoColor=22D3EE" alt="Vapi" /></a>
+<a><img src="https://img.shields.io/badge/Telnyx-0A101F?style=for-the-badge&logoColor=00E5A0" alt="Telnyx" /></a>
+<a><img src="https://img.shields.io/badge/OpenAI-0A101F?style=for-the-badge&logo=openai&logoColor=FFFFFF" alt="OpenAI" /></a>
 
 **Mobile**
 
-![Flutter](https://img.shields.io/badge/Flutter-0A101F?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Dart](https://img.shields.io/badge/Dart-0A101F?style=for-the-badge&logo=dart&logoColor=0175C2)
-![Firebase](https://img.shields.io/badge/Firebase-0A101F?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+<a><img src="https://img.shields.io/badge/Flutter-0A101F?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" /></a>
+<a><img src="https://img.shields.io/badge/Dart-0A101F?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" /></a>
+<a><img src="https://img.shields.io/badge/Firebase-0A101F?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" /></a>
 
 **Automation and Backend**
 
-![n8n](https://img.shields.io/badge/n8n-0A101F?style=for-the-badge&logo=n8n&logoColor=EA4B71)
-![TypeScript](https://img.shields.io/badge/TypeScript-0A101F?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Docker](https://img.shields.io/badge/Docker-0A101F?style=for-the-badge&logo=docker&logoColor=2496ED)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A101F?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Git](https://img.shields.io/badge/Git-0A101F?style=for-the-badge&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-0A101F?style=for-the-badge&logo=linux&logoColor=FCC624)
+<a><img src="https://img.shields.io/badge/n8n-0A101F?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" /></a>
+<a><img src="https://img.shields.io/badge/TypeScript-0A101F?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
+<a><img src="https://img.shields.io/badge/Docker-0A101F?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" /></a>
+<a><img src="https://img.shields.io/badge/PostgreSQL-0A101F?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /></a>
+<a><img src="https://img.shields.io/badge/Git-0A101F?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" /></a>
+<a><img src="https://img.shields.io/badge/Linux-0A101F?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" /></a>
 
 ---
 
